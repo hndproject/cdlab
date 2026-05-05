@@ -1,0 +1,64 @@
+Ex.No:1 Scan reserved word & Identifiers
+Compile the code with:
+lex exp1.l
+gcc lex.yy.c -o exp1 -lfl
+Execute the code with
+./exp1
+
+EX.NO:2.A Program to recognize a valid arithmetic expression
+Compile the code:
+yacc -d exp2a.y
+lex exp2a.l
+gcc lex.yy.c y.tab.c -o exp2a -lfl
+Execute the code:
+./exp2a
+(ctrl+d for output)
+
+EX.NO: 2B Program To Recognize A Valid Variable
+Compile the code:
+yacc -d exp2b.y
+lex exp2b.l
+gcc lex.yy.c y.tab.c -o exp2b -lfl
+Execute the code:
+./exp2b
+
+Ex.No: 2c Implementation of calculator using lex and yacc
+Compile the code:
+yacc -d exp2c.y
+lex exp2c.l
+gcc lex.yy.c y.tab.c -o exp2c -lfl
+Execute the code:
+./exp2c
+(ctrl+d for output)
+
+Ex.No:3 Implement Predictive Parsing algorithm
+Compile the code:
+gcc exp3.c -o exp3
+Execute the code:
+./exp3
+
+Ex.No: 4 Implement SLR(1) Parsing algorithm
+Compile the code:
+gcc exp4.c -o exp4
+Execute the code:
+./exp4
+
+Ex.No:5 Design LALR bottom up parser for the given language
+Compile the code:
+gcc exp5.c -o exp5
+Execute the code:
+./exp5
+
+Ex.No:6 Write a program for implementing the functionalities of predictive
+parser for a mini language
+Compile the code:
+gcc exp6.c -o exp6
+Execute the code:
+./exp6
+
+
+Ex.No:7 Write a program for constructing of LL (1) parsing
+Compile the code:
+gcc exp7.c -o exp7
+Execute the code:
+./exp7

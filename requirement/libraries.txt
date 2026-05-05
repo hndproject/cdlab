@@ -1,0 +1,11 @@
+gcc-core
+gcc-g++
+make
+flex
+gdb
+nano
+curl
+bison
+binutils
+bash
+git
